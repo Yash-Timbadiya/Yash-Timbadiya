@@ -1,22 +1,22 @@
 {
   "username": "Yash-Timbadiya",
-  "generated_at": "2026-11-28T15:38:01Z",
+  "generated_at": "2026-11-29T15:39:11Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 1377,
-  "active_days": 256,
+  "total_contributions": 1355,
+  "active_days": 250,
   "avg_per_active_day": 5.4,
   "current_streak": {
-    "length": 52,
+    "length": 53,
     "start": "2026-10-07",
-    "end": "2026-11-27"
+    "end": "2026-11-28"
   },
   "longest_streak": {
-    "length": 52,
+    "length": 53,
     "start": "2026-10-07",
-    "end": "2026-11-27"
+    "end": "2026-11-28"
   },
   "best_day": {
     "date": "2026-02-06",
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-11",
-      "total": 28
+      "total": 5
     },
     {
       "month": "2025-12",
@@ -73,45 +73,10 @@
     },
     {
       "month": "2026-11",
-      "total": 93
+      "total": 94
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-11-24",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2025-11-25",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2025-11-26",
-      "count": 8,
-      "level": 2
-    },
-    {
-      "date": "2025-11-27",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2025-11-28",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-11-29",
-      "count": 2,
-      "level": 1
-    },
     {
       "date": "2025-11-30",
       "count": 5,
@@ -1929,6 +1894,11 @@
     },
     {
       "date": "2026-11-28",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-11-29",
       "count": 0,
       "level": 0
     }
